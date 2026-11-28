@@ -41,7 +41,8 @@
     "lv4": "Deep dive",
     "lv4Soon": "Proof sketches, code and references are coming.",
     "lv3Soon": "Step-by-step derivations are coming (M4).",
-    "draft": "Draft · not yet reviewed."
+    "draft": "Draft · not yet reviewed.",
+    "toLv2": "Build it up step by step →"
   },
   "explicit": {
     "title": "Explicit formula slider",

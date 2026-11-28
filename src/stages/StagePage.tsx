@@ -70,7 +70,24 @@ export default function StagePage({ n, content, graphics, prev, next }: Props) {
           <Link to="/glossary">{t('nav.glossaryHint')}</Link>
         </p>
       )}
-      {layer === 'lv1' && <Prose segments={story} graphics={graphics} />}
+      {layer === 'lv1' && (
+        <>
+          <Prose segments={story} graphics={graphics} />
+          {lv2 && (
+            <p className="next-layer">
+              <button
+                className="btn primary"
+                onClick={() => {
+                  setLayer('lv2');
+                  window.scrollTo({ top: 0 });
+                }}
+              >
+                {t('layer.toLv2')}
+              </button>
+            </p>
+          )}
+        </>
+      )}
       {layer === 'lv2' &&
         (lv2 ? (
           <>

@@ -222,3 +222,4 @@ a.ghost { text-decoration: none; color: var(--fg); display: inline-flex; align-i
 .site-map li.goal { border-color: var(--danger); }
 .site-map .stages { color: var(--muted); font-size: 12px; margin-left: 6px; }
 .warmup-link { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.next-layer { margin: 28px 0 0; text-align: center; }
