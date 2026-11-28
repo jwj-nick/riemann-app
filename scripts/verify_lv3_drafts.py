@@ -85,6 +85,19 @@ for p_ in primerange(2, 1001):
     prod *= 1 - p_**-2
 check("S4 오일러의 체: ζ(2)·∏_{p≤1000}(1−p⁻²) ≈ 1", abs(float(zeta(2)) * prod - 1) < 2e-4, f"{float(zeta(2)) * prod:.6f}")
 
+# --- 이해(Lv2) 탭·준비 운동 수치 ---
+tbl = {1: (4, 2.5), 2: (25, 4.0), 3: (168, 5.95), 4: (1229, 8.14), 5: (9592, 10.43), 6: (78498, 12.74), 9: (50847534, 19.67)}
+check("Lv2 S2 '몇 개 중 하나꼴' 표", all(pi_x[f"1e{e}"] == p_ and abs(10**e / p_ - r) < 0.006 for e, (p_, r) in tbl.items()))
+check("Lv2 S2 π(10¹²)=37,607,912,018 → 26.59", abs(10**12 / 37607912018 - 26.59) < 0.005)
+check("Lv2 S7 표 x^β (x=10⁶)", [round(10 ** (6 * b)) for b in (0.5, 0.6, 0.8)] == [1000, 3981, 63096])
+check("Lv2 S7 x^0.7/x^0.5 ≈ 15.8", abs(10**1.2 - 15.85) < 0.01)
+check("Lv2 S4 (Σ2⁻ᵏ)(Σ3⁻ᵏ) = 3 = Σ_{3-smooth} 1/n", abs(2 * 1.5 - sum(1 / (2**a * 3**b) for a in range(60) for b in range(40))) < 1e-9)
+check("Lv2 S5 1/(1−x): x=2 → −1, x=3 → −½", 1 / (1 - 2) == -1 and 1 / (1 - 3) == -0.5)
+check("준비운동 조화급수 10⁶항 ≈ 14.4", abs(sum(1 / k for k in range(1, 10**6 + 1)) - 14.39) < 0.01)
+check("준비운동 ln 10⁶ = 2.303×6 ≈ 13.8", abs(math.log(1e6) - 13.8155) < 1e-3)
+check("준비운동 π(30) = 10", sum(1 for n in range(2, 31) if all(n % d for d in range(2, n))) == 10)
+check("Lv2 S1 211 소수, 30031 = 59·509", all(211 % d for d in range(2, 15)) and 59 * 509 == 30031)
+
 for name, ok, detail in checks:
     print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail else ""))
 bad = [c for c in checks if not c[1]]

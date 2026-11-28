@@ -36,7 +36,7 @@
   },
   "layer": {
     "lv1": "Story",
-    "lv2": "Intuition",
+    "lv2": "Understand",
     "lv3": "Formula",
     "lv4": "Deep dive",
     "lv4Soon": "Proof sketches, code and references are coming.",
@@ -201,5 +201,50 @@
     "all": "All primes ≤ 1000",
     "explain": "Multiplying by (1 − 1/{{p}}²) removes every term divisible by {{p}}. What remains is the sum over numbers not yet removed.",
     "done": "After {{n}} primes only about 1/1² is left: ζ(2) × ∏(1 − 1/p²) → 1, so ζ(2) = ∏ 1/(1 − 1/p²)."
+  },
+  "circleWave": {
+    "title": "The shadow of circular motion = a wave",
+    "speed": "Speed",
+    "note": "As the blue arrow turns, plot only the height of its tip to the right and you get the orange sine wave. Faster turning = denser wave (higher pitch)."
+  },
+  "halving": {
+    "title": "Filling a square with ½ + ¼ + ⅛ + …",
+    "note": "{{n}} pieces added; the gap left is {{gap}}. Adding pieces forever never exceeds the square (1), and the gap shrinks to 0."
+  },
+  "logRuler": {
+    "title": "Log = counting the zeros",
+    "zeros": "zeros",
+    "note": "Each ×10 adds 1 to log₁₀: multiplication becomes addition. ln is the same ruler stretched by 2.303."
+  },
+  "squareWave": {
+    "title": "Building a square wave from sine waves",
+    "count": "{{k}} sine waves",
+    "target": "Target square wave",
+    "sum": "Sum of sines",
+    "last": "Sine just added",
+    "note": "One sine is a round hill. Adding smaller sines at 3×, 5×, 7× … the frequency sharpens the corners. In Stage 6 we add 'zero waves' instead to build the prime staircase."
+  },
+  "phasor": {
+    "title": "Arrow sum: inside the zeta function",
+    "end": "Distance from tip to origin: {{d}}",
+    "zero": "Zero! (γ ≈ {{g}})",
+    "height": "Height t (s = ½ + it)",
+    "arrows": "{{m}} arrows drawn (dashed = sum of thousands more)",
+    "note": "Arrow n has length 1/√n and is turned by t·ln n (even ones point the other way). Changing t spins each arrow at its own speed; when the tip of the chain returns to the origin, that is a zero."
+  },
+  "warmup": {
+    "title": "Warm-up",
+    "intro": "Only four tools are needed on the way to the Riemann hypothesis. Five minutes each, with pictures instead of a calculator.",
+    "open": "Start with the warm-up",
+    "short": "Warm-up: logs · circles and waves · infinite sums · rotation"
+  },
+  "map": {
+    "title": "The whole map",
+    "s1": "Primes are irregular",
+    "s2": "Yet their average density is regular",
+    "s3": "The problem is the error from the average",
+    "s4": "Error = a sum of waves, one per zero",
+    "s5": "Size of a wave = horizontal position of its zero",
+    "s6": "RH: all at ½ → smallest possible error"
   }
 }

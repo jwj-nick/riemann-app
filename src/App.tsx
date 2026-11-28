@@ -3,6 +3,7 @@ import { HashRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Home from './pages/Home';
 import Glossary from './pages/Glossary';
+import WarmUp from './pages/WarmUp';
 import { setEdition, useEdition } from './lib/edition';
 import Stage06 from './stages/Stage06';
 import { Stage00, Stage01, Stage02, Stage03, Stage04 } from './stages/basic';
@@ -42,6 +43,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/glossary" element={<Glossary />} />
+          <Route path="/warmup" element={<WarmUp />} />
           <Route path="/stage/0" element={<Stage00 />} />
           <Route path="/stage/1" element={<Stage01 />} />
           <Route path="/stage/2" element={<Stage02 />} />

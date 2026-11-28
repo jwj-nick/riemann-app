@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { loadProgress, resetProgress } from '../lib/progress';
 import { useEdition } from '../lib/edition';
+import SiteMap from '../components/SiteMap';
 
 const READY = new Set([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
 
@@ -48,6 +49,13 @@ export default function Home() {
           </button>
         </p>
       )}
+      <SiteMap />
+      <p className="warmup-link">
+        <Link to="/warmup" className="btn">
+          {t('warmup.open')}
+        </Link>{' '}
+        <span className="muted">{t('warmup.short')}</span>
+      </p>
       <ol className="stage-list">
         {Array.from({ length: 10 }, (_, i) => (
           <li key={i} className={READY.has(i) ? 'ready' : 'soon'}>

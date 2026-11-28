@@ -10,6 +10,7 @@ import j7 from '../../content/ko/junior/stage-07.md';
 import j8 from '../../content/ko/junior/stage-08.md';
 import j9 from '../../content/ko/junior/stage-09.md';
 import ZetaLandscape from '../components/viz/ZetaLandscape';
+import PhasorSum from '../components/viz/PhasorSum';
 import ZetaSpiral from '../components/viz/ZetaSpiral';
 import OffLineWorld from '../components/viz/OffLineWorld';
 import PrimeSound from '../components/viz/PrimeSound';
@@ -39,7 +40,7 @@ import s8ko from '../../content/ko/stage-08.md';
 import s8en from '../../content/en/stage-08.md';
 
 export const Stage05 = () => (
-  <StagePage n={5} prev={4} next={6} content={{ lv2: { ko: x5 }, story: { ko: s5ko, en: s5en }, junior: { ko: j5 }, lv3: { ko: l5, en: e5 }, lv3Draft: true, lv4: { ko: d5, en: f5 }, lv4Draft: true }} graphics={{ 'zeta-landscape': <ZetaLandscape /> }} />
+  <StagePage n={5} prev={4} next={6} content={{ lv2: { ko: x5 }, story: { ko: s5ko, en: s5en }, junior: { ko: j5 }, lv3: { ko: l5, en: e5 }, lv3Draft: true, lv4: { ko: d5, en: f5 }, lv4Draft: true }} graphics={{ 'phasor-sum': <PhasorSum />, 'zeta-landscape': <ZetaLandscape /> }} />
 );
 
 export function Stage07() {
